@@ -72,7 +72,7 @@ PostgreSQL relational database with:
 
 ## 📬 Contact
 
-- 📧 Email: mamadoukamara@protom.me
+- 📧 Email: mamadoukamara@proton.me
 - 📞 Phone: +225 01 61 10 1060
 - 🔗 LinkedIn: https://linkedin.com/in/mamadoukamara-analytics
 - 💻 GitHub: https://github.com/mamadou-kamara
